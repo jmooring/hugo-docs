@@ -1,12 +1,12 @@
 {{/* gotmplfmt-ignore-all */ -}}
 
 {{/*
-Renders the child sections of the given top-level section, listing each child's
-immediate descendants.
+Renders the child sections of the given section, listing each child's immediate
+descendants.
 
-@param {string} section The top-level section to render.
+@param {string} section The logical path of the section to render.
 
-@example {{% section-index section="/functions" %}}
+@example {{% section-index section="/docs/reference/functions" %}}
 
 Each heading's id attribute is derived from the child section's title, such as
 "page-methods" or "cast-functions", so that it does not collide with the id
@@ -40,5 +40,5 @@ as "page".
 		{{ end }}
 	{{ end }}
 {{ else }}
-	{{ errorf "The %q shortcodes was unable to find the %q section. See %s" .Name $section .Position }}
+	{{ errorf "The %q shortcode was unable to find the %q section. See %s" .Name $section .Position }}
 {{ end }}

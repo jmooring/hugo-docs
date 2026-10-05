@@ -279,11 +279,11 @@ public/
 └── index.html
 ```
 
-[`Page.GetPage`]: /methods/page/getpage/
-[`Permalink`]: /methods/resource/permalink/
-[`Publish`]: /methods/resource/publish/
-[`RelPermalink`]: /methods/resource/relpermalink/
-[`Site.GetPage`]: /methods/site/getpage/
-[`resources.Publish`]: /functions/resources/publish/
+[`Page.GetPage`]: /docs/reference/methods/page/getpage/
+[`Permalink`]: /docs/reference/methods/resource/permalink/
+[`Publish`]: /docs/reference/methods/resource/publish/
+[`RelPermalink`]: /docs/reference/methods/resource/relpermalink/
+[`Site.GetPage`]: /docs/reference/methods/site/getpage/
+[`resources.Publish`]: /docs/reference/methods/resource/publish/
 [page bundles]: /content-management/organization/#page-bundles
 [page resources]: /content-management/page-resources/

@@ -3,7 +3,6 @@ title: Quick start
 description: Create your first Hugo project.
 params:
   minVersion: v0.158.0
-weight: 10
 ---
 
 In this tutorial you will:
@@ -189,17 +188,17 @@ Hugo's [forum][] is an active community of users and developers who answer quest
 [Ananke]: https://github.com/gohugo-ananke/ananke
 [Git submodule]: https://git-scm.com/book/en/v2/Git-Tools-Submodules
 [Install Git]: https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
-[Install Hugo]: /installation/
+[Install Hugo]: /docs/installation/
 [Markdown]: https://daringfireball.net/projects/markdown/
 [PowerShell]: https://learn.microsoft.com/en-us/powershell/scripting/install/install-powershell-on-windows?view=powershell-7.6
 [are different applications]: https://learn.microsoft.com/en-us/powershell/scripting/whats-new/differences-from-windows-powershell?view=powershell-7.6
 [documentation]: https://gohugo-ananke.github.io/documentation/
 [draft, future, and expired content]: /getting-started/usage/#draft-future-and-expired-content
 [forum]: https://discourse.gohugo.io/
-[front matter]: /content-management/front-matter/
-[host and deploy]: /host-and-deploy/
+[front matter]: /docs/reference/front-matter/
+[host and deploy]: /docs/guides/host-and-deploy/
 [live testing tool]: https://spec.commonmark.org/dingus/
-[project configuration]: /configuration/
+[project configuration]: /docs/reference/configuration/
 [project skeleton]: /getting-started/directory-structure/#project-skeleton
 [requesting help]: https://discourse.gohugo.io/t/requesting-help/9132
 [specification]: https://spec.commonmark.org/

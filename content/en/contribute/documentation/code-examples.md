@@ -200,5 +200,5 @@ tags = ['fiction']
 ```
 
 [`code-toggle`]: /contribute/documentation/shortcodes/#code-toggle
-[`params`]: /content-management/front-matter/#parameters
+[`params`]: /docs/reference/front-matter/#parameters
 [reference pages]: /contribute/documentation/reference-pages/

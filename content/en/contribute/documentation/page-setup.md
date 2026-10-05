@@ -42,16 +42,18 @@ Field|Description|Required
 `aliases`|Previous URLs used to access this page|&nbsp;
 `expiryDate`|The expiration date|&nbsp;
 
-Use the `hugo new content` command to create a new page with the correct front matter. Hugo selects an archetype from the `archetypes` directory based on the top-level section, with dedicated archetypes for the `functions`, `methods`, and `news` sections. Specify the path relative to the `content/en` directory:
+Use the `hugo new content` command to create a new page with the correct front matter. Hugo selects an archetype from the `archetypes` directory based on the top-level section, with a dedicated archetype for the `news` section. Specify the path relative to the `content/en` directory.
+
+To create a function or method page, use the `--kind` flag to select the `functions` or `methods` archetype:
 
 ```sh
-hugo new content functions/strings/ToUpper.md
+hugo new content --kind functions docs/reference/functions/strings/ToUpper.md
 ```
 
 To create a glossary entry, use the `--kind` flag to select the `glossary` archetype:
 
 ```sh
-hugo new content --kind glossary quick-reference/glossary/page-kind.md
+hugo new content --kind glossary docs/reference/glossary/page-kind.md
 ```
 
 ### Page titles
@@ -67,7 +69,7 @@ Do not use formatting, such as backticks, bold, or italic, in the `description` 
 
 When writing the page `description`, use imperative present tense when possible. For example:
 
-{{< code-toggle file=content/en/functions/cast/_index.md fm=true >}}
+{{< code-toggle file=content/en/docs/reference/functions/cast/_index.md fm=true >}}
 title: Cast functions
 description: Use these functions to cast a value from one data type to another.
 {{< /code-toggle >}}
@@ -101,7 +103,7 @@ Use of the alternate title is limited to the "See also" sidebar.
 
 The search index includes the `keywords` field in front matter, and gives a match in this field more weight than a match in the description or content. Use the `keywords` field to add terms that readers might search for, but that do not appear in the title, such as abbreviations or other names for the subject of the page. Enter each term in lowercase. For example:
 
-{{< code-toggle file=content/en/troubleshooting/faq.md fm=true >}}
+{{< code-toggle file=content/en/docs/troubleshooting/faq.md fm=true >}}
 title: Frequently asked questions
 description: Find answers to the questions that new users ask most often.
 keywords: [faq]
@@ -179,9 +181,9 @@ This setting removes a page from the search index:
     path = '/section/page-name'
 {{< /code-toggle >}}
 
-[`aliases`]: /content-management/front-matter/#aliases
+[`aliases`]: /docs/reference/front-matter/#aliases
 [concept page]: /contribute/documentation/concept-pages/
-[glossary]: /quick-reference/glossary/
+[glossary]: /docs/reference/glossary/
 [related content]: /content-management/related-content/
-[search settings]: /configuration/search/
+[search settings]: /docs/reference/configuration/search/
 [shared content]: /contribute/documentation/shortcodes/#shared-content
