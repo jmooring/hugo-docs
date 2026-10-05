@@ -147,7 +147,7 @@ main() {
   # Directory, relative to the project root, containing snippets that are
   # included beneath headings on other pages. The first heading in a snippet
   # may be at any permitted level.
-  declare -r snippets="content/en/_common"
+  declare -r snippets="content/en/docs/_common"
 
   declare -i errors=0
   declare check_first file headings

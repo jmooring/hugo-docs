@@ -259,7 +259,7 @@ Do not add a section that describes how to define the settings of a category sep
 ```md {file="content/example.md"}
 You can define these settings separately for each language, as described in [localized settings][].
 
-[localized settings]: /configuration/languages/#localized-settings
+[localized settings]: /docs/reference/configuration/languages/#localized-settings
 ```
 
 Do not add sections that give step-by-step instructions to complete a task, such as creating a custom output format. Place task instructions on a guide page, and link to it.
@@ -316,16 +316,16 @@ Under `## Configuration categories`, describe each key alphabetically using a de
 
 When a general setting also appears under `## Base settings` on a category page, keep the two descriptions consistent. Follow the [shared content][] guidelines to decide whether to create a snippet.
 
-[Markdown attributes]: /content-management/markdown-attributes/
+[Markdown attributes]: /docs/concepts/markdown-attributes/
 [`eturl`]: /contribute/documentation/shortcodes/#eturl
-[`fmt.Printf`]: /functions/fmt/printf/
+[`fmt.Printf`]: /docs/reference/functions/fmt/printf/
 [code examples]: /contribute/documentation/code-examples/
-[data types page]: /quick-reference/data-types/#scalars
+[data types page]: /docs/reference/data-types/#scalars
 [escaping shortcode syntax]: /contribute/documentation/code-examples/#escaping-shortcode-syntax
 [example lead-ins]: /contribute/documentation/code-examples/#example-lead-ins
 [section heading]: /contribute/documentation/writing-style/#section-headings
 [section headings]: /contribute/documentation/writing-style/#section-headings
 [shared content]: /contribute/documentation/shortcodes/#shared-content
 [shortcodes]: /contribute/documentation/shortcodes/
-[template lookup order]: /templates/lookup-order/
+[template lookup order]: /docs/reference/template-lookup-order/
 [writing style]: /contribute/documentation/writing-style/

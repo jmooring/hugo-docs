@@ -1,7 +1,6 @@
 ---
 title: Basic usage
 description: Use the command-line interface (CLI) to perform basic tasks.
-weight: 20
 ---
 
 ## Test your installation
@@ -126,13 +125,13 @@ In a simple hosting environment, where you typically `ftp`, `rsync`, or `scp` yo
 You can also deploy your site to a [CI/CD](g) platform, where a push to your remote Git repository triggers a build and deployment. Because the platform builds your project after the push, your repository contains the entire project directory, typically excluding the `public` directory. Learn more in the [host and deploy][] section.
 
 [LiveReload]: https://github.com/livereload/livereload-js
-[`--destination`]: /commands/hugo/#options
-[`cascade`]: /content-management/front-matter/#cascade
-[`cleanDestinationDir`]: /configuration/build/#clean-destination-directory
-[`hugo build`]: /commands/hugo/
-[`hugo server`]: /commands/hugo_server/
-[`publishDir`]: /configuration/all/#publishdir
+[`--destination`]: /docs/reference/commands/hugo/#options
+[`cascade`]: /docs/reference/front-matter/#cascade
+[`cleanDestinationDir`]: /docs/reference/configuration/build/#clean-destination-directory
+[`hugo build`]: /docs/reference/commands/hugo_build/
+[`hugo server`]: /docs/reference/commands/hugo_server/
+[`publishDir`]: /docs/reference/configuration/all/#publishdir
 [build options]: /content-management/build-options/
-[front matter]: /content-management/front-matter/
-[host and deploy]: /host-and-deploy/
-[installing]: /installation/
+[front matter]: /docs/reference/front-matter/
+[host and deploy]: /docs/guides/host-and-deploy/
+[installing]: /docs/installation/

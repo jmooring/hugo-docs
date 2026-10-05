@@ -1,0 +1,4 @@
+---
+title: Embedded partials
+description:
+---

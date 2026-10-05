@@ -91,7 +91,7 @@ weight      = 80
 
 ## Configuration
 
-See [configure related content][].
+See [configure related content][configuration].
 
-[`keyVals`]: /functions/collections/keyvals/
-[configure related content]: /configuration/related-content/
+[`keyVals`]: /docs/reference/functions/collections/keyvals/
+[configuration]: /docs/reference/configuration/related-content/

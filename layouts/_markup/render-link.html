@@ -64,6 +64,8 @@ either of these shortcodes in conjunction with this render hook.
 @returns {template.HTML}
 */}}
 
+{{- $t := debug.Timer "linkRenderHook" }}
+
 {{- /* Initialize. */}}
 {{- $templateName := templates.Current.Name }}
 {{- $allowedSchemes := slice "http" "https" }}
@@ -291,7 +293,7 @@ either of these shortcodes in conjunction with this render hook.
 {{- $text := .text | transform.Plainify | strings.ToLower }}
 
 {{- /* Initialize. */}}
-{{- $glossaryPath := "/quick-reference/glossary" }}
+{{- $glossaryPath := "/docs/reference/glossary" }}
 {{- $termGiven := $text }}
 {{- $termActual := "" }}
 {{- $termSingular := inflect.Singularize $termGiven }}

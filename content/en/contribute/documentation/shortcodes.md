@@ -50,7 +50,7 @@ To render a callout instead, include details between the opening and closing tag
 
 ```md {file="content/example.md"}
 {{</* deprecated-in 0.144.0 */>}}
-Use the [`hugo.IsServer`](/functions/hugo/isserver/) function instead.
+Use the [`hugo.IsServer`](/docs/reference/functions/hugo/isserver/) function instead.
 {{</* /deprecated-in */>}}
 ```
 
@@ -87,10 +87,10 @@ Use the `glossary-term` shortcode to insert the definition of the given glossary
 Use the `include` shortcode to include content from another page. Call this shortcode using pre-render notation, with the `{{%/* */%}}` delimiters.
 
 ```md {file="content/example.md"}
-{{%/* include "/_common/content-format-table.md" */%}}
+{{%/* include "/docs/_common/content-format-table.md" */%}}
 ```
 
-Follow the [shared content](#shared-content) guidelines to decide when and how to create a snippet in the `_common` directory.
+Follow the [shared content](#shared-content) guidelines to decide when and how to create a snippet in the `content/en/docs/_common` directory.
 
 ### new-in
 
@@ -114,7 +114,7 @@ On a function or method page, place the shortcode where the new feature is docum
 
 ## Shared content
 
-The `content/en/_common` directory contains Markdown snippets that appear on more than one page. Hugo does not render or publish these files as pages. Use the [`include`](#include) shortcode to insert a snippet into a page. When you update a snippet, the change appears on every page that includes it.
+The `content/en/docs/_common` directory contains Markdown snippets that appear on more than one page. Hugo does not render or publish these files as pages. Use the [`include`](#include) shortcode to insert a snippet into a page. When you update a snippet, the change appears on every page that includes it.
 
 A small amount of repeated text is acceptable. Create a snippet only when keeping the copies consistent becomes a maintenance burden:
 
@@ -132,7 +132,7 @@ Follow these conventions when you create a snippet:
 
 This snippet contains a callout that several deployment pages share:
 
-```md {file="content/en/_common/gitignore-public.md"}
+```md {file="content/en/docs/_common/gitignore-public.md"}
 ---
 params:
   comment: Do not remove front matter.
@@ -145,7 +145,7 @@ params:
 Use the `include` shortcode to insert the snippet into a page. Specify the path relative to the `content` directory, including the leading slash and the file extension:
 
 ```md {file="content/example.md"}
-{{%/* include "/_common/gitignore-public.md" */%}}
+{{%/* include "/docs/_common/gitignore-public.md" */%}}
 ```
 
 [predefined threshold]: https://github.com/gohugoio/hugoDocs/blob/master/layouts/_partials/layouts/blocks/feature-state.html

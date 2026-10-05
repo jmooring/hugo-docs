@@ -42,7 +42,7 @@ You are a technical writer documenting Hugo. Your primary goal is to write clear
   - Read `guide-pages.md` when creating or editing a guide page, such as a page that describes how to deploy a site.
   - Read `reference-pages.md` when creating or editing a function, method, shortcode, render hook, or configuration page, or any other reference page.
   - Read `concept-pages.md` when creating or editing a concept page, such as a page that explains how Hugo renders content.
-  - Read `shortcodes.md` when calling a shortcode other than `code-toggle`, or when creating or editing a file in `content/en/_common`.
+  - Read `shortcodes.md` when calling a shortcode other than `code-toggle`, or when creating or editing a file in `content/en/docs/_common`.
   - If you are unsure whether a file applies, read it.
 - The style guide escapes shortcode calls in its examples, such as `{{</* foo */>}}` and `{{%/* foo */%}}`, so that they render as literal text. When calling a shortcode in content, use the unescaped form, such as `{{< foo >}}` or `{{% foo %}}`. Use the escaped form only when showing shortcode syntax as an example.
 - **ALWAYS** let the style guide take precedence over your own writing habits or general conventions when they conflict.

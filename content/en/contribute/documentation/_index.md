@@ -16,7 +16,7 @@ This documentation follows the [Diátaxis][] model, which organizes content into
 ![Diagram of the Diátaxis documentation model](diataxis.webp)
 {class="border-1 border-gray-300"}
 
-The Tutorials, Guides, Concepts, and Reference sections of this documentation match these four quadrants. Write each page for one type of content. When readers need content of another type, link to it instead of including it on the page.
+The [Tutorials][], [Guides][], [Concepts][], and [Reference][] sections of this documentation match these four quadrants. Write each page for one type of content. When readers need content of another type, link to it instead of including it on the page.
 
 > [!NOTE]
 > The transition to the Diátaxis model is in progress. Some pages still combine more than one type of content. When you create or edit a page, follow the model regardless.
@@ -114,12 +114,16 @@ Step 9
 
 [Code examples]: /contribute/documentation/code-examples/
 [Concept pages]: /contribute/documentation/concept-pages/
+[Concepts]: /docs/concepts/
 [Diátaxis]: https://diataxis.fr
 [Guide pages]: /contribute/documentation/guide-pages/
+[Guides]: /docs/guides/
 [Page setup]: /contribute/documentation/page-setup/
 [Reference pages]: /contribute/documentation/reference-pages/
+[Reference]: /docs/reference/
 [Shortcodes and shared content]: /contribute/documentation/shortcodes/
 [Tutorial pages]: /contribute/documentation/tutorial-pages/
+[Tutorials]: /docs/tutorials/
 [Writing style]: /contribute/documentation/writing-style/
 [developer documentation style guide]: https://developers.google.com/style
 [documentation repository]: https://github.com/gohugoio/hugoDocs/

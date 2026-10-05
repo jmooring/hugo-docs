@@ -78,8 +78,8 @@ Adhere to these Markdown conventions:
   ```md {file="content/example.md"}
   See the [front matter][] and [aliases][] documentation.
 
-  [front matter]: /content-management/front-matter/
-  [aliases]: /content-management/front-matter/#aliases
+  [front matter]: /docs/reference/front-matter/
+  [aliases]: /docs/reference/front-matter/#aliases
   ```
 
 - Use [inline links][] to link to fragments on the same page. For example:
@@ -177,7 +177,7 @@ Wrap shortcode names in backticks. Link to the shortcode page using the name as 
 ```md {file="content/example.md"}
 Use the [`highlight`][] shortcode to render syntax-highlighted code.
 
-[`highlight`]: /shortcodes/highlight/
+[`highlight`]: /docs/reference/embedded-shortcodes/highlight/
 ```
 
 ## Glossary
@@ -365,23 +365,23 @@ Use one of these three callout types. The callout type is case-insensitive.
 
 [ATX]: https://spec.commonmark.org/current/#atx-headings
 [Basic English]: https://simple.wikipedia.org/wiki/Basic_English
-[Glossary]: /quick-reference/glossary/
+[Glossary]: /docs/reference/glossary/
 [`glossary-term`]: /contribute/documentation/shortcodes/#glossary-term
 [`include`]: /contribute/documentation/shortcodes/#include
-[`layout`]: /content-management/front-matter/#layout
+[`layout`]: /docs/reference/front-matter/#layout
 [collapsed link references]: https://discourse.gohugo.io/t/55714
 [example lead-ins]: /contribute/documentation/code-examples/#example-lead-ins
 [fenced code blocks]: https://spec.commonmark.org/current/#fenced-code-blocks
 [front matter]: /contribute/documentation/page-setup/#front-matter
 [indented code blocks]: https://spec.commonmark.org/current/#indented-code-blocks
 [inline links]: https://discourse.gohugo.io/t/55714
-[layout_method]: /methods/page/layout/
+[layout_method]: /docs/reference/methods/page/layout/
 [list items]: https://spec.commonmark.org/current/#list-items
-[list of fields]: /content-management/front-matter/#fields
-[multidimensional content model]: /content-management/content-dimensions/
-[parameters section]: /content-management/front-matter/#parameters
+[list of fields]: /docs/reference/front-matter/#fields
+[multidimensional content model]: /docs/concepts/content-dimensions/
+[parameters section]: /docs/reference/front-matter/#parameters
 [raw HTML]: https://spec.commonmark.org/current/#raw-html
 [related content]: /contribute/documentation/page-setup/#related-content
 [setext]: https://spec.commonmark.org/current/#setext-heading
-[site parameters]: /configuration/params/
-[template lookup order]: /templates/lookup-order/
+[site parameters]: /docs/reference/configuration/params/
+[template lookup order]: /docs/reference/template-lookup-order/
