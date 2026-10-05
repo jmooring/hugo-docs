@@ -1,0 +1,4 @@
+---
+title: GoAT diagrams
+description:
+---

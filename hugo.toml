@@ -38,7 +38,7 @@ disableAliases = true
   [cascade.params]
     isFunctionOrMethod = true
   [cascade.target]
-    path = '{/functions/*/**,/methods/*/**}'
+    path = '{/docs/reference/functions/*/**,/docs/reference/methods/*/**}'
     kind = 'page'
 
 [frontmatter]
@@ -133,15 +133,15 @@ disableAliases = true
   [[search.includes]]
     kind = 'page'
   [[search.includes]]
-    path = '/quick-reference/glossary'
+    path = '/docs/reference/glossary'
   [[search.excludes]]
-    path = '/documentation'
+    path = '/docs'
   [[search.excludes]]
-    path = '/functions/all'
+    path = '/docs/reference/functions/all'
   [[search.excludes]]
-    path = '/methods/all'
+    path = '/docs/reference/methods/all'
   [[search.excludes]]
-    path = '/quick-reference/emojis'
+    path = '/docs/reference/emojis'
 
 [security]
   [security.exec]
@@ -171,29 +171,33 @@ disableAliases = true
 
 [menus]
   [[menus.global]]
-    identifier = 'news'
-    name       = 'News'
-    pageRef    = '/news/'
-    weight     = 1
+    identifier = 'about'
+    name       = 'About'
+    pageRef    = '/about/'
+    weight     = 10
   [[menus.global]]
     identifier = 'docs'
     name       = 'Docs'
-    url        = '/documentation/'
-    weight     = 5
+    url        = '/docs/'
+    weight     = 20
+  [[menus.global]]
+    identifier = 'news'
+    name       = 'News'
+    pageRef    = '/news/'
+    weight     = 30
+  [[menus.global]]
+    identifier = 'contribute'
+    name       = 'Contribute'
+    pageRef    = '/contribute/'
+    weight     = 40
   [[menus.global]]
     identifier = 'themes'
     name       = 'Themes'
     url        = 'https://themes.gohugo.io/'
-    weight     = 10
+    weight     = 50
   [[menus.global]]
     identifier = 'community'
     name       = 'Community'
     post       = 'external'
     url        = 'https://discourse.gohugo.io/'
-    weight     = 150
-  [[menus.global]]
-    identifier = 'github'
-    name       = 'GitHub'
-    post       = 'external'
-    url        = 'https://github.com/gohugoio/hugo'
     weight     = 200

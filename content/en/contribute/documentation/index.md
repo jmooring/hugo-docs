@@ -10,6 +10,24 @@ We welcome corrections and improvements to the documentation. The documentation 
 - For corrections and improvements to existing documentation, submit issues and pull requests to the [documentation repository][].
 - For documentation of new features, include the documentation changes in your pull request to the [project repository][].
 
+## Approach
+
+In June 2026 we began transitioning to the [Diátaxis][] documentation model.
+
+![Diagram of Diataxis approach to documentation](diataxis.webp)
+{class="border-1 border-gray-300"}
+
+These quadrants match the [Tutorials][], [Guides][], [Concepts][], and [Reference][] sections of this documentation.
+
+The initial phase of the transition was primarily focused on regorganizing existing content rather than rewriting or creating new content. Consequently, some pages may cross quarant boundaries more than expected. This will improve over time.
+
+[The Good Docs Project][] provides a useful, open-source [template repository][] that supports the Diátaxis model:
+
+- [Concept template][]
+- [Guide template][]
+- [Reference template][]
+- [Tutorial template][]
+
 ## Guidelines
 
 Follow Google's [developer documentation style guide][] where practical. If this guide conflicts with Google's, follow this guide.
@@ -88,8 +106,8 @@ Adhere to these Markdown conventions:
   ```md {file="content/example.md"}
   See the [front matter][] and [aliases][] documentation.
 
-  [front matter]: /content-management/front-matter/
-  [aliases]: /content-management/front-matter/#aliases
+  [front matter]: /docs/reference/front-matter/
+  [aliases]: /docs/reference/front-matter/#aliases
   ```
 
 - Use [inline links][] to link to fragments on the same page. For example:
@@ -187,7 +205,7 @@ Wrap shortcode names in backticks. Link to the shortcode page using the name as 
 ```md {file="content/example.md"}
 Use the [`highlight`][] shortcode to render syntax-highlighted code.
 
-[`highlight`]: /shortcodes/highlight/
+[`highlight`]: /docs/reference/embedded-shortcodes/highlight/
 ```
 
 ### Glossary
@@ -359,16 +377,18 @@ Field|Description|Required
 `aliases`|Previous URLs used to access this page|&nbsp;
 `expiryDate`|The expiration date|&nbsp;
 
-Use the `hugo new content` command to create a new page with the correct front matter. Hugo selects an archetype from the `archetypes` directory based on the top-level section, with dedicated archetypes for the `functions`, `methods`, and `news` sections. Specify the path relative to the `content/en` directory:
+Use the `hugo new content` command to create a new page with the correct front matter. Hugo selects an archetype from the `archetypes` directory based on the top-level section, with a dedicated archetype for the `news` section. Specify the path relative to the `content/en` directory.
+
+To create a function or method page, use the `--kind` flag to select the `functions` or `methods` archetype:
 
 ```sh
-hugo new content functions/strings/ToUpper.md
+hugo new content --kind functions docs/reference/functions/strings/ToUpper.md
 ```
 
 To create a glossary entry, use the `--kind` flag to select the `glossary` archetype:
 
 ```sh
-hugo new content --kind glossary quick-reference/glossary/page-kind.md
+hugo new content --kind glossary docs/reference/glossary/page-kind.md
 ```
 
 ### Page titles
@@ -384,7 +404,7 @@ Do not use formatting, such as backticks, bold, or italic, in the `description` 
 
 When writing the page `description`, use imperative present tense when possible. For example:
 
-{{< code-toggle file=content/en/functions/cast/_index.md fm=true >}}
+{{< code-toggle file=content/en/docs/reference/functions/cast/_index.md fm=true >}}
 title: Cast functions
 description: Use these functions to cast a value from one data type to another.
 {{< /code-toggle >}}
@@ -418,7 +438,7 @@ Use of the alternate title is limited to the "See also" sidebar.
 
 The search index includes the `keywords` field in front matter, and gives a match in this field more weight than a match in the description or content. Use the `keywords` field to add terms that readers might search for, but that do not appear in the title, such as abbreviations or other names for the subject of the page. Enter each term in lowercase. For example:
 
-{{< code-toggle file=content/en/troubleshooting/faq.md fm=true >}}
+{{< code-toggle file=content/en/docs/troubleshooting/faq.md fm=true >}}
 title: Frequently asked questions
 description: Find answers to the questions that new users ask most often.
 keywords: [faq]
@@ -780,7 +800,7 @@ Do not add a section that describes how to define the settings of a category sep
 ```md {file="content/example.md"}
 You can define these settings separately for each language, as described in [localized settings][].
 
-[localized settings]: /configuration/languages/#localized-settings
+[localized settings]: /docs/reference/configuration/languages/#localized-settings
 ```
 
 Do not add sections that give step-by-step instructions to complete a task, such as creating a custom output format. Place task instructions on a guide page, and link to it.
@@ -1066,7 +1086,7 @@ Use one of these three callout types. The callout type is case-insensitive.
 
 ## Shared content
 
-The `content/en/_common` directory contains Markdown snippets that appear on more than one page. Hugo does not render or publish these files as pages. Use the [`include`](#include) shortcode to insert a snippet into a page. When you update a snippet, the change appears on every page that includes it.
+The `content/en/docs/_common` directory contains Markdown snippets that appear on more than one page. Hugo does not render or publish these files as pages. Use the [`include`](#include) shortcode to insert a snippet into a page. When you update a snippet, the change appears on every page that includes it.
 
 A small amount of repeated text is acceptable. Create a snippet only when keeping the copies consistent becomes a maintenance burden:
 
@@ -1084,7 +1104,7 @@ Follow these conventions when you create a snippet:
 
 This snippet contains a callout that several deployment pages share:
 
-```md {file="content/en/_common/gitignore-public.md"}
+```md {file="content/en/docs/_common/gitignore-public.md"}
 ---
 _comment: Do not remove front matter.
 ---
@@ -1096,7 +1116,7 @@ _comment: Do not remove front matter.
 Use the `include` shortcode to insert the snippet into a page. Specify the path relative to the `content` directory, including the leading slash and the file extension:
 
 ```md {file="content/example.md"}
-{{%/* include "/_common/gitignore-public.md" */%}}
+{{%/* include "/docs/_common/gitignore-public.md" */%}}
 ```
 
 ## Shortcodes
@@ -1145,7 +1165,7 @@ You can also include details:
 
 ```md {file="content/example.md"}
 {{</* deprecated-in 0.144.0 */>}}
-Use the [`hugo.IsServer`](/functions/hugo/isserver/) function instead.
+Use the [`hugo.IsServer`](/docs/reference/functions/hugo/isserver/) function instead.
 {{</* /deprecated-in */>}}
 ```
 
@@ -1182,10 +1202,10 @@ Use the `glossary-term` shortcode to insert the definition of the given glossary
 Use the `include` shortcode to include content from another page. Call this shortcode using the `{{%/* */%}}` notation.
 
 ```md {file="content/example.md"}
-{{%/* include "/_common/content-format-table.md" */%}}
+{{%/* include "/docs/_common/content-format-table.md" */%}}
 ```
 
-Follow the [shared content](#shared-content) guidelines to decide when and how to create a snippet in the `_common` directory.
+Follow the [shared content](#shared-content) guidelines to decide when and how to create a snippet in the `content/en/docs/_common` directory.
 
 ### new-in
 
@@ -1264,25 +1284,36 @@ Step 9
 
 [ATX]: https://spec.commonmark.org/current/#atx-headings
 [Basic English]: https://simple.wikipedia.org/wiki/Basic_English
-[Glossary]: /quick-reference/glossary/
-[Markdown attributes]: /content-management/markdown-attributes/
-[`aliases`]: /content-management/front-matter/#aliases
-[`layout`]: /content-management/front-matter/#layout
+[Concept template]: https://gitlab.com/tgdp/templates/-/tree/main/concept
+[Concepts]: /docs/concepts/
+[Diátaxis]: https://diataxis.fr
+[Glossary]: /docs/reference/glossary/
+[Guide template]: https://gitlab.com/tgdp/templates/-/tree/main/how-to
+[Guides]: /docs/guides
+[Markdown attributes]: /docs/concepts/markdown-attributes/
+[Reference template]: https://gitlab.com/tgdp/templates/-/tree/main/reference
+[Reference]: /docs/reference
+[The Good Docs Project]: https://www.thegooddocsproject.dev/
+[Tutorial template]: https://gitlab.com/tgdp/templates/-/tree/main/tutorial
+[Tutorials]: /docs/tutorials
+[`aliases`]: /docs/reference/front-matter/#aliases
+[`layout`]: /docs/reference/front-matter/#layout
 [collapsed link references]: https://discourse.gohugo.io/t/55714
-[data types page]: /quick-reference/data-types/#scalars
+[data types page]: /docs/reference/data-types/#scalars
 [developer documentation style guide]: https://developers.google.com/style
 [documentation repository]: https://github.com/gohugoio/hugoDocs/
 [fenced code blocks]: https://spec.commonmark.org/current/#fenced-code-blocks
 [indented code blocks]: https://spec.commonmark.org/current/#indented-code-blocks
 [inline links]: https://discourse.gohugo.io/t/55714
 [issues]: https://github.com/gohugoio/hugoDocs/issues
-[layout_method]: /methods/page/layout/
+[layout_method]: /docs/reference/methods/page/layout/
 [list items]: https://spec.commonmark.org/current/#list-items
-[multidimensional content model]: /content-management/content-dimensions/
+[multidimensional content model]: /docs/concepts/content-dimensions/
 [predefined threshold]: https://github.com/gohugoio/hugoDocs/blob/master/layouts/_partials/layouts/blocks/feature-state.html
 [project repository]: https://github.com/gohugoio/hugo
 [raw HTML]: https://spec.commonmark.org/current/#raw-html
 [related content]: /content-management/related-content/
-[search settings]: /configuration/search/
+[search settings]: /docs/reference/configuration/search/
 [setext]: https://spec.commonmark.org/current/#setext-heading
-[template lookup order]: /templates/lookup-order/
+[template lookup order]: /docs/reference/template-lookup-order/
+[template repository]: https://gitlab.com/tgdp/templates
